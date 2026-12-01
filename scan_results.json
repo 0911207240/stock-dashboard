@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-01",
-  "timestamp": "2026-12-01 19:11",
+  "date": "2026-12-02",
+  "timestamp": "2026-12-02 03:47",
   "regime": {
     "state": "盤整",
     "emoji": "🟡",
-    "macro_desc": "10年債 4.92%（20日 -1bp）｜長短利差 +0.78｜信用面穩定"
+    "macro_desc": "10年債 5.05%（20日 +15bp）｜長短利差 +0.84｜信用面穩定"
   },
   "buy_signals": [
     {
@@ -73,19 +73,6 @@
   ],
   "sell_signals": [
     {
-      "name": "蘋果",
-      "ticker": "AAPL",
-      "score": -2,
-      "price": 354.0,
-      "change_pct": -1.27,
-      "vol_ratio": 1.3,
-      "is_holding": false,
-      "signals": [
-        "KD 死亡交叉 (K=71.0)",
-        "威廉%R 超買回落 (-33.7)"
-      ]
-    },
-    {
       "name": "緯穎",
       "ticker": "6669.TW",
       "score": -2,
@@ -96,32 +83,6 @@
       "signals": [
         "KD 死亡交叉 (K=75.5)",
         "威廉%R 超買回落 (-24.5)"
-      ]
-    },
-    {
-      "name": "高通",
-      "ticker": "QCOM",
-      "score": -2,
-      "price": 170.72999572753906,
-      "change_pct": -4.76,
-      "vol_ratio": 1.4,
-      "is_holding": false,
-      "signals": [
-        "KD 死亡交叉 (K=66.8)",
-        "威廉%R 超買回落 (-37.0)"
-      ]
-    },
-    {
-      "name": "Palantir",
-      "ticker": "PLTR",
-      "score": -2,
-      "price": 168.38999938964844,
-      "change_pct": -2.2,
-      "vol_ratio": 1.26,
-      "is_holding": false,
-      "signals": [
-        "KD 死亡交叉 (K=81.9)",
-        "威廉%R 超買回落 (-21.2)"
       ]
     },
     {
@@ -171,24 +132,22 @@
   },
   "daytrade": [],
   "ptt": {
-    "market": "狂熱",
+    "market": "樂觀",
     "watch": [
       {
-        "name": "技嘉",
+        "name": "中華電",
         "kind": "悲觀",
-        "mentions": 174,
-        "inst_net": 1644,
-        "note": "GB300流中國事件，多酸技嘉並預期明天一根"
+        "mentions": 15,
+        "inst_net": 2879,
+        "note": "嫌估值過高、想放空、持續破底"
       },
       {
-        "name": "萬海",
+        "name": "國巨",
         "kind": "悲觀",
-        "mentions": 11,
-        "inst_net": 1295,
-        "note": "盤中跳水，多為嘲諷抱怨，少數尾盤接"
+        "mentions": 23,
+        "inst_net": 1206,
+        "note": "多在說套牢、投信連賣、冤魂"
       }
     ]
-  },
-  "monthly_report": "📅 【12月月報】\n\n【持股現況】\n總市值：$1,096,526\n未實現損益：+$140,185\n\n【當月當沖】無已結案紀錄",
-  "monthly_report_date": "12月"
+  }
 }
