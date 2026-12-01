@@ -1689,5 +1689,20 @@
     ],
     "portfolio_value": 1059962.0,
     "portfolio_pnl": 103622.0
+  },
+  {
+    "date": "2026-12-01",
+    "taiex_close": 41540.04,
+    "taiex_chg_pct": 1.02,
+    "regime": "盤整",
+    "regime_emoji": "🟡",
+    "min_score": 70,
+    "top_sectors": [
+      "PCB/基板績優",
+      "光電",
+      "晶圓代工/零組件"
+    ],
+    "portfolio_value": 1096526.0,
+    "portfolio_pnl": 140185.0
   }
 ]
