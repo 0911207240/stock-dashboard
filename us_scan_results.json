@@ -1,84 +1,57 @@
 {
-  "date": "2026-12-01",
-  "timestamp": "2026-12-01 18:02",
+  "date": "2026-12-03",
+  "timestamp": "2026-12-03 00:55",
   "signals": [
     {
-      "name": "蘋果",
-      "ticker": "AAPL",
+      "name": "英特爾",
+      "ticker": "INTC",
       "score": -2,
-      "price": 354.0,
-      "change_pct": -1.27,
-      "vol_ratio": 1.3,
-      "week52_pct": 96.0,
+      "price": 60.05,
+      "change_pct": -3.98,
+      "vol_ratio": 0.47,
+      "week52_pct": 27.9,
       "valuation": {
-        "trailing_pe": 38.901096,
-        "forward_pe": 33.482365,
-        "ev_to_ebitda": 30.219,
-        "peg": 2.8397,
-        "fcf_yield": 0.0205,
-        "cash_conversion": 1.1,
-        "revenue_growth": 0.117,
-        "target_upside": -0.0188,
-        "recommendation": 2.17778
+        "forward_pe": 33.10425,
+        "ev_to_ebitda": 17.111,
+        "fcf_yield": 0.0026,
+        "revenue_growth": 0.209,
+        "target_upside": 0.5069,
+        "recommendation": 2.5102
       },
-      "bear": [],
+      "bear": [
+        "f_loss"
+      ],
       "signals": [
-        "KD 死亡交叉 (K=71.0)",
-        "威廉%R 超買回落 (-33.7)"
+        "KD 死亡交叉 (K=78.2)",
+        "威廉%R 超買回落 (-21.8)"
       ]
     },
     {
-      "name": "高通",
-      "ticker": "QCOM",
+      "name": "Alphabet",
+      "ticker": "GOOGL",
       "score": -2,
-      "price": 170.73,
-      "change_pct": -4.76,
-      "vol_ratio": 1.4,
-      "week52_pct": 38.0,
+      "price": 293.31,
+      "change_pct": -2.22,
+      "vol_ratio": 0.29,
+      "week52_pct": 34.5,
       "valuation": {
-        "trailing_pe": 12.79835,
-        "forward_pe": 14.0152855,
-        "ev_to_ebitda": 17.984,
-        "peg": 0.8864,
-        "fcf_yield": 0.0499,
-        "cash_conversion": 0.82,
-        "revenue_growth": -0.084,
-        "target_upside": 0.085,
-        "recommendation": 2.62162
+        "trailing_pe": 15.309128,
+        "forward_pe": 19.15729,
+        "ev_to_ebitda": 19.039,
+        "peg": 0.9371,
+        "fcf_yield": -0.0003,
+        "cash_conversion": 0.76,
+        "revenue_growth": 0.247,
+        "target_upside": 0.336,
+        "recommendation": 1.38983
       },
       "bear": [
-        "f_slow"
+        "f_cash",
+        "f_fcf"
       ],
       "signals": [
-        "KD 死亡交叉 (K=66.8)",
-        "威廉%R 超買回落 (-37.0)"
-      ]
-    },
-    {
-      "name": "Palantir",
-      "ticker": "PLTR",
-      "score": -2,
-      "price": 168.39,
-      "change_pct": -2.2,
-      "vol_ratio": 1.26,
-      "week52_pct": 60.1,
-      "valuation": {
-        "trailing_pe": 118.58451,
-        "forward_pe": 66.16763,
-        "ev_to_ebitda": 117.878,
-        "peg": 1.2601,
-        "fcf_yield": 0.0065,
-        "cash_conversion": 1.12,
-        "revenue_growth": 0.959,
-        "target_upside": 0.3179,
-        "recommendation": 1.76471
-      },
-      "bear": [
-        "f_rich"
-      ],
-      "signals": [
-        "KD 死亡交叉 (K=81.9)",
-        "威廉%R 超買回落 (-21.2)"
+        "KD 死亡交叉 (K=78.5)",
+        "威廉%R 超買回落 (-27.6)"
       ]
     }
   ]
