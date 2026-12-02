@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-02",
-  "timestamp": "2026-12-02 03:47",
+  "date": "2026-12-03",
+  "timestamp": "2026-12-03 01:51",
   "regime": {
     "state": "盤整",
     "emoji": "🟡",
-    "macro_desc": "10年債 5.05%（20日 +15bp）｜長短利差 +0.84｜信用面穩定"
+    "macro_desc": "10年債 5.07%（20日 +12bp）｜長短利差 +0.86｜信用面穩定"
   },
   "buy_signals": [
     {
@@ -13,7 +13,7 @@
       "score": 1,
       "price": 48.959999084472656,
       "change_pct": 1.6,
-      "vol_ratio": 0.61,
+      "vol_ratio": 0.6,
       "is_holding": true,
       "signals": [
         "MACD 黃金交叉"
@@ -50,7 +50,7 @@
       "score": 1,
       "price": 29.969999313354492,
       "change_pct": 0.44,
-      "vol_ratio": 0.83,
+      "vol_ratio": 0.81,
       "is_holding": true,
       "signals": [
         "MACD 黃金交叉"
@@ -78,11 +78,24 @@
       "score": -2,
       "price": 1660.0,
       "change_pct": -4.32,
-      "vol_ratio": 1.03,
+      "vol_ratio": 0.99,
       "is_holding": false,
       "signals": [
         "KD 死亡交叉 (K=75.5)",
         "威廉%R 超買回落 (-24.5)"
+      ]
+    },
+    {
+      "name": "Alphabet",
+      "ticker": "GOOGL",
+      "score": -2,
+      "price": 293.5293884277344,
+      "change_pct": -2.15,
+      "vol_ratio": 0.32,
+      "is_holding": false,
+      "signals": [
+        "KD 死亡交叉 (K=79.1)",
+        "威廉%R 超買回落 (-27.1)"
       ]
     },
     {
@@ -105,7 +118,7 @@
       "score": -2,
       "price": 126.0,
       "change_pct": -1.95,
-      "vol_ratio": 1.13,
+      "vol_ratio": 1.12,
       "is_holding": false,
       "signals": [
         "KD 死亡交叉 (K=81.8)",
@@ -118,7 +131,7 @@
       "score": -2,
       "price": 989.0,
       "change_pct": -3.04,
-      "vol_ratio": 0.9,
+      "vol_ratio": 0.88,
       "is_holding": false,
       "signals": [
         "KD 死亡交叉 (K=84.5)",
@@ -135,18 +148,18 @@
     "market": "樂觀",
     "watch": [
       {
-        "name": "中華電",
+        "name": "技嘉",
         "kind": "悲觀",
-        "mentions": 15,
-        "inst_net": 2879,
-        "note": "嫌估值過高、想放空、持續破底"
+        "mentions": 10,
+        "inst_net": 623,
+        "note": "捲入晶片轉運調查，擔心利空"
       },
       {
-        "name": "國巨",
+        "name": "中華電",
         "kind": "悲觀",
-        "mentions": 23,
-        "inst_net": 1206,
-        "note": "多在說套牢、投信連賣、冤魂"
+        "mentions": 16,
+        "inst_net": 21,
+        "note": "防禦股太貴，多人說想放空中華電"
       }
     ]
   }

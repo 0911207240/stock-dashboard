@@ -1,6 +1,6 @@
 {
   "2330": {
-    "fetched_at": "2026-12-02T03:45:21.623152",
+    "fetched_at": "2026-12-03T01:48:15.086731",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [
@@ -9,13 +9,13 @@
     ],
     "headline_count": 10,
     "sample_headlines": [
-      "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?",
-      "Best AI Stocks to Buy Now in December for 70% Upside: AEIS",
-      "Jensen Huang faces Congress. Should you still bet on Nvidia?"
+      "TSMC Stock: My Price Target After Its 51% Revenue Growth",
+      "Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.",
+      "Warren Buffett dies at 96: What the greatest investor taught us"
     ]
   },
   "0056": {
-    "fetched_at": "2026-12-02T03:45:24.928740",
+    "fetched_at": "2026-12-03T01:48:30.135243",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -25,7 +25,7 @@
     ]
   },
   "2317": {
-    "fetched_at": "2026-12-02T03:45:29.586168",
+    "fetched_at": "2026-12-03T01:47:58.859921",
     "sentiment_score": 1,
     "signal": "bullish",
     "keywords": [
@@ -39,7 +39,7 @@
     ]
   },
   "0050": {
-    "fetched_at": "2026-12-02T03:45:10.371948",
+    "fetched_at": "2026-12-03T01:48:36.065067",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -49,7 +49,7 @@
     ]
   },
   "2454": {
-    "fetched_at": "2026-12-02T03:45:19.231831",
+    "fetched_at": "2026-12-03T01:48:22.916448",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -61,7 +61,7 @@
     ]
   },
   "2882": {
-    "fetched_at": "2026-12-02T03:45:32.788598",
+    "fetched_at": "2026-12-03T01:48:42.883179",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -73,7 +73,7 @@
     ]
   },
   "2881": {
-    "fetched_at": "2026-12-02T03:45:36.525927",
+    "fetched_at": "2026-12-03T01:48:57.545295",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -83,7 +83,7 @@
     ]
   },
   "2884": {
-    "fetched_at": "2026-12-02T03:45:44.488372",
+    "fetched_at": "2026-12-03T01:49:04.580297",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -95,7 +95,7 @@
     ]
   },
   "2880": {
-    "fetched_at": "2026-12-02T03:45:55.625916",
+    "fetched_at": "2026-12-03T01:49:25.467898",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -105,7 +105,7 @@
     ]
   },
   "2886": {
-    "fetched_at": "2026-12-02T03:45:41.260980",
+    "fetched_at": "2026-12-03T01:48:49.867737",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -115,19 +115,19 @@
     ]
   },
   "2887": {
-    "fetched_at": "2026-12-02T03:45:58.661842",
+    "fetched_at": "2026-12-03T01:49:32.578142",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
     "headline_count": 10,
     "sample_headlines": [
-      "Strategy Stocks Jump 8.05% in First Session After MSCI Index Exit",
-      "Sky’s stUSDS Crunch Eases After $69M Repayment",
-      "ACA Silver Premiums Rise 14% for 2027, With Increases in 48 States"
+      "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market",
+      "Prediction: Berkshire Will Start Spending Its $377.4 Billion Cash Hoard in 2027. Here’s Why.",
+      "Warren Buffett: 'By far the best investment you can make is in yourself'"
     ]
   },
   "2892": {
-    "fetched_at": "2026-12-02T03:45:52.374832",
+    "fetched_at": "2026-12-03T01:49:18.567596",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -139,7 +139,7 @@
     ]
   },
   "1102": {
-    "fetched_at": "2026-12-02T03:46:12.999691",
+    "fetched_at": "2026-12-03T01:49:40.649427",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -151,7 +151,7 @@
     ]
   },
   "2885": {
-    "fetched_at": "2026-12-02T03:46:02.514909",
+    "fetched_at": "2026-12-03T01:49:39.396582",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -161,7 +161,7 @@
     ]
   },
   "5880": {
-    "fetched_at": "2026-12-02T03:46:05.646094",
+    "fetched_at": "2026-12-03T01:49:40.117626",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -171,19 +171,19 @@
     ]
   },
   "2891": {
-    "fetched_at": "2026-12-02T03:45:49.070608",
+    "fetched_at": "2026-12-03T01:49:12.268267",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
     "headline_count": 10,
     "sample_headlines": [
-      "Strategy Stocks Jump 8.05% in First Session After MSCI Index Exit",
-      "Sky’s stUSDS Crunch Eases After $69M Repayment",
-      "ACA Silver Premiums Rise 14% for 2027, With Increases in 48 States"
+      "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market",
+      "Prediction: Berkshire Will Start Spending Its $377.4 Billion Cash Hoard in 2027. Here’s Why.",
+      "Warren Buffett: 'By far the best investment you can make is in yourself'"
     ]
   },
   "1101": {
-    "fetched_at": "2026-12-02T03:46:09.005501",
+    "fetched_at": "2026-12-03T01:49:39.797830",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -193,7 +193,7 @@
     ]
   },
   "1103": {
-    "fetched_at": "2026-12-02T03:46:17.434073",
+    "fetched_at": "2026-12-03T01:49:40.985099",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -203,7 +203,7 @@
     ]
   },
   "1109": {
-    "fetched_at": "2026-12-02T03:46:26.024318",
+    "fetched_at": "2026-12-03T01:49:41.736126",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -213,7 +213,7 @@
     ]
   },
   "1104": {
-    "fetched_at": "2026-12-02T03:46:21.330542",
+    "fetched_at": "2026-12-03T01:49:41.393633",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -223,7 +223,7 @@
     ]
   },
   "1110": {
-    "fetched_at": "2026-12-02T03:46:30.750941",
+    "fetched_at": "2026-12-03T01:49:42.131972",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -233,7 +233,7 @@
     ]
   },
   "2603": {
-    "fetched_at": "2026-12-02T03:46:34.671930",
+    "fetched_at": "2026-12-03T01:49:42.571680",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -243,7 +243,7 @@
     ]
   },
   "2615": {
-    "fetched_at": "2026-12-02T03:46:42.933880",
+    "fetched_at": "2026-12-03T01:49:43.274734",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -254,7 +254,7 @@
     ]
   },
   "2609": {
-    "fetched_at": "2026-12-02T03:46:38.823504",
+    "fetched_at": "2026-12-03T01:49:42.900731",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -265,7 +265,7 @@
     ]
   },
   "1301": {
-    "fetched_at": "2026-12-02T03:46:46.700785",
+    "fetched_at": "2026-12-03T01:49:43.659106",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -277,7 +277,7 @@
     ]
   },
   "6505": {
-    "fetched_at": "2026-12-02T03:46:52.559114",
+    "fetched_at": "2026-12-03T01:49:44.030240",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [
@@ -292,7 +292,7 @@
     ]
   },
   "1326": {
-    "fetched_at": "2026-12-02T03:46:52.301324",
+    "fetched_at": "2026-12-03T01:49:44.403060",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -302,7 +302,7 @@
     ]
   },
   "1303": {
-    "fetched_at": "2026-12-02T03:46:51.592264",
+    "fetched_at": "2026-12-03T01:49:44.773367",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -314,7 +314,7 @@
     ]
   },
   "2002": {
-    "fetched_at": "2026-12-02T03:46:53.147680",
+    "fetched_at": "2026-12-03T01:49:45.145705",
     "sentiment_score": 1,
     "signal": "bullish",
     "keywords": [
@@ -328,7 +328,7 @@
     ]
   },
   "2015": {
-    "fetched_at": "2026-12-02T03:46:52.805968",
+    "fetched_at": "2026-12-03T01:49:46.347845",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -338,19 +338,19 @@
     ]
   },
   "2303": {
-    "fetched_at": "2026-12-02T03:46:53.272724",
+    "fetched_at": "2026-12-03T01:49:45.897300",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
     "headline_count": 10,
     "sample_headlines": [
+      "Taiwan Semiconductor is Down 10% in 6 Months: This Wall Street Desk Says 165% Gains to Come",
       "Can TSM's Revenues Withstand Stiff U.S. Export Control Pressures?",
-      "GFS' AI Optical Connectivity Business Gains Traction: Can it Sustain?",
-      "United Microelectronics (UMC) – A Chipmaker with a Bargain Entry that Investors Wrote Off Too Soon?"
+      "GFS' AI Optical Connectivity Business Gains Traction: Can it Sustain?"
     ]
   },
   "3711": {
-    "fetched_at": "2026-12-02T03:46:52.930769",
+    "fetched_at": "2026-12-03T01:49:45.479121",
     "sentiment_score": 1,
     "signal": "bullish",
     "keywords": [
@@ -358,13 +358,13 @@
     ],
     "headline_count": 10,
     "sample_headlines": [
+      "Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading",
       "Asian Equities Traded in the US as American Depositary Receipts Rise in Tuesday Trading",
-      "Asian Equities Traded in the US as American Depositary Receipts Rise in Monday Trading",
-      "ASX's LEAP Demand Accelerates: Can Revenue Growth Stay Strong?"
+      "Asian Equities Traded in the US as American Depositary Receipts Rise in Monday Trading"
     ]
   },
   "2449": {
-    "fetched_at": "2026-12-02T03:46:53.390668",
+    "fetched_at": "2026-12-03T01:49:46.682184",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -376,7 +376,7 @@
     ]
   },
   "00881": {
-    "fetched_at": "2026-12-02T03:46:53.641525",
+    "fetched_at": "2026-12-03T01:49:47.503990",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -386,7 +386,7 @@
     ]
   },
   "00878": {
-    "fetched_at": "2026-12-02T03:46:53.841052",
+    "fetched_at": "2026-12-03T01:49:47.077256",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -396,7 +396,7 @@
     ]
   },
   "00919": {
-    "fetched_at": "2026-12-02T03:46:54.024425",
+    "fetched_at": "2026-12-03T01:49:48.287697",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -406,7 +406,7 @@
     ]
   },
   "00929": {
-    "fetched_at": "2026-12-02T03:46:54.216094",
+    "fetched_at": "2026-12-03T01:49:47.952565",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -416,7 +416,7 @@
     ]
   },
   "00713": {
-    "fetched_at": "2026-12-02T03:46:54.393353",
+    "fetched_at": "2026-12-03T01:49:48.795445",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -426,7 +426,7 @@
     ]
   },
   "00900": {
-    "fetched_at": "2026-12-02T03:46:54.563007",
+    "fetched_at": "2026-12-03T01:49:49.318432",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -436,7 +436,7 @@
     ]
   },
   "2382": {
-    "fetched_at": "2026-12-02T03:46:54.679768",
+    "fetched_at": "2026-12-03T01:49:50.005851",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -448,7 +448,7 @@
     ]
   },
   "3231": {
-    "fetched_at": "2026-12-02T03:46:54.801761",
+    "fetched_at": "2026-12-03T01:49:49.721741",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -460,7 +460,7 @@
     ]
   },
   "2376": {
-    "fetched_at": "2026-12-02T03:46:55.159715",
+    "fetched_at": "2026-12-03T01:49:50.336984",
     "sentiment_score": 1,
     "signal": "bullish",
     "keywords": [
@@ -474,7 +474,7 @@
     ]
   },
   "2377": {
-    "fetched_at": "2026-12-02T03:46:55.555323",
+    "fetched_at": "2026-12-03T01:49:50.725095",
     "sentiment_score": 1,
     "signal": "bullish",
     "keywords": [
@@ -484,25 +484,25 @@
     ],
     "headline_count": 10,
     "sample_headlines": [
+      "Rent Manager Collaborates with LeaseTrack to Offer New Manufactured Housing Insurance Option",
       "MSI Rides on Healthy Operating Margin Growth: Will it Sustain?",
-      "MSI Powers the Next Era of AI Infrastructure at SC26",
-      "MSI MGA and Red Bull Reunite to Define a New Benchmark for Global Esports"
+      "MSI Powers the Next Era of AI Infrastructure at SC26"
     ]
   },
   "2308": {
-    "fetched_at": "2026-12-02T03:46:56.290064",
+    "fetched_at": "2026-12-03T01:49:51.095636",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
     "headline_count": 10,
     "sample_headlines": [
+      "Schneider Electric and Delta Electronics partner to accelerate next-generation motion technology",
       "Why Delta Electronics Stock Is A Key AI Data Center Play Outside China",
-      "Delta Electronics Highlights Its Future-Ready AI Containerized Data Center, Industrial Automation and Energy Infrastructure Solutions at IIEE Expo 2026 in the Philippines",
-      "U.S. Data Center Cooling Market Size, Share, Trends and Forecast (2026-2031) Featuring Profiles of Carrier, Delta Electronics, Johnson Controls, Schneider Electric, STULZ, Vertiv and More"
+      "Delta Electronics Highlights Its Future-Ready AI Containerized Data Center, Industrial Automation and Energy Infrastructure Solutions at IIEE Expo 2026 in the Philippines"
     ]
   },
   "6669": {
-    "fetched_at": "2026-12-02T03:46:56.151300",
+    "fetched_at": "2026-12-03T01:49:51.427735",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -514,7 +514,7 @@
     ]
   },
   "3532": {
-    "fetched_at": "2026-12-02T03:46:56.515831",
+    "fetched_at": "2026-12-03T01:49:52.331486",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -524,7 +524,7 @@
     ]
   },
   "2404": {
-    "fetched_at": "2026-12-02T03:46:57.316596",
+    "fetched_at": "2026-12-03T01:49:54.498155",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -534,7 +534,7 @@
     ]
   },
   "6139": {
-    "fetched_at": "2026-12-02T03:46:57.446408",
+    "fetched_at": "2026-12-03T01:49:54.844006",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -544,7 +544,7 @@
     ]
   },
   "3008": {
-    "fetched_at": "2026-12-02T03:46:57.858916",
+    "fetched_at": "2026-12-03T01:49:55.225984",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -555,7 +555,7 @@
     ]
   },
   "2393": {
-    "fetched_at": "2026-12-02T03:46:58.051961",
+    "fetched_at": "2026-12-03T01:49:56.112557",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -567,7 +567,7 @@
     ]
   },
   "2353": {
-    "fetched_at": "2026-12-02T03:46:58.316150",
+    "fetched_at": "2026-12-03T01:49:56.509151",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -579,7 +579,7 @@
     ]
   },
   "3406": {
-    "fetched_at": "2026-12-02T03:46:57.671414",
+    "fetched_at": "2026-12-03T01:49:55.772030",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -591,7 +591,7 @@
     ]
   },
   "2357": {
-    "fetched_at": "2026-12-02T03:46:58.596179",
+    "fetched_at": "2026-12-03T01:49:56.898266",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -603,7 +603,7 @@
     ]
   },
   "2324": {
-    "fetched_at": "2026-12-02T03:46:58.841379",
+    "fetched_at": "2026-12-03T01:49:57.520895",
     "sentiment_score": 1,
     "signal": "bullish",
     "keywords": [
@@ -611,13 +611,13 @@
     ],
     "headline_count": 10,
     "sample_headlines": [
-      "Anthropic Stock Swung From $115 to $74 in a Week. Here's the Price I'd Pay Now.",
-      "Strategy Stocks Jump 8.05% in First Session After MSCI Index Exit",
-      "Trump Backs Jensen Huang Amid Capitol Hill Scrutiny, Says The Nvidia Chief Is The ‘Babe Ruth’ Of That World"
+      "Apple Stock Is Up 5 Months Straight. Time to Take Profits?",
+      "Intel Stock Gets Snagged in Report of Delay at Elon Musk’s Chip-Making Operation",
+      "Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks"
     ]
   },
   "2356": {
-    "fetched_at": "2026-12-02T03:46:58.957546",
+    "fetched_at": "2026-12-03T01:49:57.207928",
     "sentiment_score": 1,
     "signal": "bullish",
     "keywords": [
@@ -631,7 +631,7 @@
     ]
   },
   "6488O": {
-    "fetched_at": "2026-12-02T03:46:56.712749",
+    "fetched_at": "2026-12-03T01:49:51.813389",
     "sentiment_score": -1,
     "signal": "bearish",
     "keywords": [
@@ -645,7 +645,7 @@
     ]
   },
   "3680O": {
-    "fetched_at": "2026-12-02T03:46:57.119481",
+    "fetched_at": "2026-12-03T01:49:54.131179",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -655,18 +655,14 @@
     ]
   },
   "5483O": {
-    "fetched_at": "2026-12-02T03:46:56.912460",
+    "fetched_at": "2026-12-03T01:49:53.719818",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
-    "headline_count": 2,
-    "sample_headlines": [
-      "Semicon Network Summit 2026 Advances Global Chip Collaboration in the AI Era",
-      "Yahoo! Finance: 5483.TWO News"
-    ]
+    "headline_count": 0
   },
   "4938": {
-    "fetched_at": "2026-12-02T03:46:59.508689",
+    "fetched_at": "2026-12-03T01:49:57.934246",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -674,11 +670,11 @@
     "sample_headlines": [
       "PEGATRON Brings AI Infrastructure from Design to Deployment at OCP Global Summit 2026",
       "Together AI raises $800 million Series C at $8.3 billion valuation",
-      "There may not be an iPhone 18 this year, reports suggest"
+      "Open-source AI firm Together AI secures $800m in Series C"
     ]
   },
   "2412": {
-    "fetched_at": "2026-12-02T03:46:59.799397",
+    "fetched_at": "2026-12-03T01:49:58.793259",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [
@@ -693,7 +689,7 @@
     ]
   },
   "3045": {
-    "fetched_at": "2026-12-02T03:47:00.075684",
+    "fetched_at": "2026-12-03T01:49:59.044441",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -701,11 +697,11 @@
     "sample_headlines": [
       "Taiwan Mobile Co Ltd (TPE:3045) (Q3 2026) Earnings Call Highlights: Telco+ Surges 34% as AI ...",
       "Taiwan Mobile Co Ltd (TPE:3045) (Q2 2026) Earnings Call Highlights: Record Profit and Strategic ...",
-      "Taiwan Mobile Co Ltd (TPE:3045) Q1 2026 Earnings Call Highlights: Strong Financial Performance ..."
+      "Liminal Custody Partners with Taiwan Mobile &amp; SYSTEX to Build Taiwan's Institutional Digital Asset Infra"
     ]
   },
   "6770": {
-    "fetched_at": "2026-12-02T03:47:00.897997",
+    "fetched_at": "2026-12-03T01:49:59.271604",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -717,7 +713,7 @@
     ]
   },
   "5347O": {
-    "fetched_at": "2026-12-02T03:47:00.660024",
+    "fetched_at": "2026-12-03T01:50:00.192198",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -729,7 +725,7 @@
     ]
   },
   "3105O": {
-    "fetched_at": "2026-12-02T03:47:01.119206",
+    "fetched_at": "2026-12-03T01:49:59.930524",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -741,7 +737,7 @@
     ]
   },
   "2327": {
-    "fetched_at": "2026-12-02T03:47:01.239535",
+    "fetched_at": "2026-12-03T01:49:59.678713",
     "sentiment_score": 1,
     "signal": "bullish",
     "keywords": [
@@ -755,7 +751,7 @@
     ]
   },
   "2492": {
-    "fetched_at": "2026-12-02T03:47:01.348323",
+    "fetched_at": "2026-12-03T01:50:00.436766",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -767,7 +763,7 @@
     ]
   },
   "2474": {
-    "fetched_at": "2026-12-02T03:47:01.599567",
+    "fetched_at": "2026-12-03T01:50:01.117760",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -779,7 +775,7 @@
     ]
   },
   "6176": {
-    "fetched_at": "2026-12-02T03:47:02.027695",
+    "fetched_at": "2026-12-03T01:50:01.469708",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -789,7 +785,7 @@
     ]
   },
   "3037": {
-    "fetched_at": "2026-12-02T03:47:02.169265",
+    "fetched_at": "2026-12-03T01:50:01.744183",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -801,7 +797,7 @@
     ]
   },
   "2409": {
-    "fetched_at": "2026-12-02T03:47:02.290284",
+    "fetched_at": "2026-12-03T01:50:02.334323",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -813,7 +809,7 @@
     ]
   },
   "2439": {
-    "fetched_at": "2026-12-02T03:47:01.839978",
+    "fetched_at": "2026-12-03T01:50:00.828138",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -824,7 +820,7 @@
     ]
   },
   "3481": {
-    "fetched_at": "2026-12-02T03:47:02.408820",
+    "fetched_at": "2026-12-03T01:50:02.804392",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -836,7 +832,7 @@
     ]
   },
   "2344": {
-    "fetched_at": "2026-12-02T03:47:02.523862",
+    "fetched_at": "2026-12-03T01:50:02.550528",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -848,19 +844,19 @@
     ]
   },
   "2408": {
-    "fetched_at": "2026-12-02T03:47:02.662075",
+    "fetched_at": "2026-12-03T01:50:02.053192",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
     "headline_count": 10,
     "sample_headlines": [
       "3 AI Infrastructure Stocks Riding Data Center Demand",
-      "Nanya to quadruple capital spending to $6.2 billion in 2027 as DRAM prices push gross margin to 79.5% — Q2...",
-      "Nanya Technology Corp (TPE:2408) Q2 2026 Earnings Call Highlights: Revenue Surges Amidst Supply ..."
+      "Nanya Technology Corp (TPE:2408) Q2 2026 Earnings Call Highlights: Revenue Surges Amidst Supply ...",
+      "Nanya to quadruple capital spending to $6.2 billion in 2027 as DRAM prices push gross margin to 79.5% — Q2..."
     ]
   },
   "2337": {
-    "fetched_at": "2026-12-02T03:47:02.962180",
+    "fetched_at": "2026-12-03T01:50:03.102341",
     "sentiment_score": 1,
     "signal": "bullish",
     "keywords": [
@@ -874,7 +870,7 @@
     ]
   },
   "2023": {
-    "fetched_at": "2026-12-02T03:47:03.163119",
+    "fetched_at": "2026-12-03T01:50:03.444687",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -884,7 +880,7 @@
     ]
   },
   "2006": {
-    "fetched_at": "2026-12-02T03:47:03.369341",
+    "fetched_at": "2026-12-03T01:50:03.766406",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -894,7 +890,7 @@
     ]
   },
   "2027": {
-    "fetched_at": "2026-12-02T03:47:03.570123",
+    "fetched_at": "2026-12-03T01:50:04.142211",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -904,7 +900,7 @@
     ]
   },
   "2010": {
-    "fetched_at": "2026-12-02T03:47:03.749491",
+    "fetched_at": "2026-12-03T01:50:04.393534",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -914,7 +910,7 @@
     ]
   },
   "2890": {
-    "fetched_at": "2026-12-02T03:47:03.923955",
+    "fetched_at": "2026-12-03T01:50:04.679996",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -924,7 +920,7 @@
     ]
   },
   "3264O": {
-    "fetched_at": "2026-12-02T03:47:04.634687",
+    "fetched_at": "2026-12-03T01:50:05.585788",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -934,7 +930,7 @@
     ]
   },
   "2801": {
-    "fetched_at": "2026-12-02T03:47:04.152011",
+    "fetched_at": "2026-12-03T01:50:04.915325",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -946,7 +942,7 @@
     ]
   },
   "2834": {
-    "fetched_at": "2026-12-02T03:47:04.346165",
+    "fetched_at": "2026-12-03T01:50:05.876792",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -956,7 +952,7 @@
     ]
   },
   "3707O": {
-    "fetched_at": "2026-12-02T03:47:04.843424",
+    "fetched_at": "2026-12-03T01:50:06.219756",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -966,7 +962,7 @@
     ]
   },
   "2883": {
-    "fetched_at": "2026-12-02T03:47:04.462880",
+    "fetched_at": "2026-12-03T01:50:05.210464",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -977,7 +973,7 @@
     ]
   },
   "6257": {
-    "fetched_at": "2026-12-02T03:47:05.028050",
+    "fetched_at": "2026-12-03T01:50:06.872622",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -987,7 +983,7 @@
     ]
   },
   "1308": {
-    "fetched_at": "2026-12-02T03:47:05.490131",
+    "fetched_at": "2026-12-03T01:50:07.214022",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -997,7 +993,7 @@
     ]
   },
   "00631L": {
-    "fetched_at": "2026-12-02T03:47:05.318737",
+    "fetched_at": "2026-12-03T01:50:07.577426",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1007,7 +1003,7 @@
     ]
   },
   "00632R": {
-    "fetched_at": "2026-12-02T03:47:05.907502",
+    "fetched_at": "2026-12-03T01:50:07.876688",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1017,7 +1013,7 @@
     ]
   },
   "3034": {
-    "fetched_at": "2026-12-02T03:47:07.098360",
+    "fetched_at": "2026-12-03T01:50:08.419841",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1027,7 +1023,7 @@
     ]
   },
   "3443": {
-    "fetched_at": "2026-12-02T03:47:06.451135",
+    "fetched_at": "2026-12-03T01:50:08.667800",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1039,7 +1035,7 @@
     ]
   },
   "3661": {
-    "fetched_at": "2026-12-02T03:47:06.720176",
+    "fetched_at": "2026-12-03T01:50:09.574043",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1051,7 +1047,7 @@
     ]
   },
   "2379": {
-    "fetched_at": "2026-12-02T03:47:06.098475",
+    "fetched_at": "2026-12-03T01:50:08.155280",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1073,7 +1069,7 @@
     ]
   },
   "2383": {
-    "fetched_at": "2026-12-02T03:47:07.422681",
+    "fetched_at": "2026-12-03T01:50:10.118660",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1085,7 +1081,7 @@
     ]
   },
   "5522": {
-    "fetched_at": "2026-12-02T03:47:05.205631",
+    "fetched_at": "2026-12-03T01:50:06.576373",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1095,7 +1091,7 @@
     ]
   },
   "3044": {
-    "fetched_at": "2026-12-02T03:47:06.888990",
+    "fetched_at": "2026-12-03T01:50:09.032007",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1105,7 +1101,7 @@
     ]
   },
   "4958": {
-    "fetched_at": "2026-12-02T03:47:07.308558",
+    "fetched_at": "2026-12-03T01:50:09.284120",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1117,7 +1113,7 @@
     ]
   },
   "6213": {
-    "fetched_at": "2026-12-02T03:47:07.536149",
+    "fetched_at": "2026-12-03T01:50:09.861709",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1127,7 +1123,7 @@
     ]
   },
   "2345": {
-    "fetched_at": "2026-12-02T03:47:07.951532",
+    "fetched_at": "2026-12-03T01:50:10.396833",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1139,7 +1135,7 @@
     ]
   },
   "2313": {
-    "fetched_at": "2026-12-02T03:47:07.644037",
+    "fetched_at": "2026-12-03T01:50:11.336410",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1151,7 +1147,7 @@
     ]
   },
   "3704": {
-    "fetched_at": "2026-12-02T03:47:08.135096",
+    "fetched_at": "2026-12-03T01:50:10.745007",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1161,7 +1157,7 @@
     ]
   },
   "5388": {
-    "fetched_at": "2026-12-02T03:47:08.980082",
+    "fetched_at": "2026-12-03T01:50:11.581168",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1173,7 +1169,7 @@
     ]
   },
   "6285": {
-    "fetched_at": "2026-12-02T03:47:08.257004",
+    "fetched_at": "2026-12-03T01:50:11.111323",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1183,7 +1179,7 @@
     ]
   },
   "2301": {
-    "fetched_at": "2026-12-02T03:47:08.673750",
+    "fetched_at": "2026-12-03T01:50:11.845641",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1195,7 +1191,7 @@
     ]
   },
   "8150": {
-    "fetched_at": "2026-12-02T03:47:09.768878",
+    "fetched_at": "2026-12-03T01:50:13.298321",
     "sentiment_score": 2,
     "signal": "bullish",
     "keywords": [
@@ -1203,13 +1199,13 @@
     ],
     "headline_count": 10,
     "sample_headlines": [
-      "ChipMOS REPORTS 23.1% YoY INCREASE IN MARCH 2026 REVENUE; 25.4% YoY INCREASE IN 1Q26 REVENUE",
       "ChipMOS to Present at Cathay Securities 2026 Q2 Industry Forum",
+      "ChipMOS REPORTS 23.1% YoY INCREASE IN MARCH 2026 REVENUE; 25.4% YoY INCREASE IN 1Q26 REVENUE",
       "ChipMOS REPORTS 17.7% YoY INCREASE IN MAY 2026 REVENUE"
     ]
   },
   "3017": {
-    "fetched_at": "2026-12-02T03:47:09.224748",
+    "fetched_at": "2026-12-03T01:50:12.184140",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1221,7 +1217,7 @@
     ]
   },
   "2385": {
-    "fetched_at": "2026-12-02T03:47:08.423264",
+    "fetched_at": "2026-12-03T01:50:14.812786",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1231,7 +1227,7 @@
     ]
   },
   "2421": {
-    "fetched_at": "2026-12-02T03:47:10.017683",
+    "fetched_at": "2026-12-03T01:50:12.975361",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1241,7 +1237,7 @@
     ]
   },
   "6148O": {
-    "fetched_at": "2026-12-02T03:47:10.233572",
+    "fetched_at": "2026-12-03T01:50:14.083605",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1251,7 +1247,7 @@
     ]
   },
   "3324O": {
-    "fetched_at": "2026-12-02T03:47:09.351825",
+    "fetched_at": "2026-12-03T01:50:12.567915",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1263,7 +1259,7 @@
     ]
   },
   "2392": {
-    "fetched_at": "2026-12-02T03:47:10.419024",
+    "fetched_at": "2026-12-03T01:50:16.211170",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1273,7 +1269,7 @@
     ]
   },
   "2365": {
-    "fetched_at": "2026-12-02T03:47:11.300934",
+    "fetched_at": "2026-12-03T01:50:15.505071",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1283,7 +1279,7 @@
     ]
   },
   "2395": {
-    "fetched_at": "2026-12-02T03:47:10.900287",
+    "fetched_at": "2026-12-03T01:50:14.424563",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1295,7 +1291,7 @@
     ]
   },
   "2312": {
-    "fetched_at": "2026-12-02T03:47:11.417034",
+    "fetched_at": "2026-12-03T01:50:16.665000",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1307,7 +1303,7 @@
     ]
   },
   "2354": {
-    "fetched_at": "2026-12-02T03:47:10.623816",
+    "fetched_at": "2026-12-03T01:50:13.610518",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1319,7 +1315,7 @@
     ]
   },
   "5426O": {
-    "fetched_at": "2026-12-02T03:47:11.890597",
+    "fetched_at": "2026-12-03T01:50:17.677311",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1329,7 +1325,7 @@
     ]
   },
   "8114": {
-    "fetched_at": "2026-12-02T03:47:11.070513",
+    "fetched_at": "2026-12-03T01:50:15.121091",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1339,7 +1335,7 @@
     ]
   },
   "8183O": {
-    "fetched_at": "2026-12-02T03:47:21.630951",
+    "fetched_at": "2026-12-03T01:50:34.132494",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1349,7 +1345,7 @@
     ]
   },
   "6202": {
-    "fetched_at": "2026-12-02T03:47:11.601517",
+    "fetched_at": "2026-12-03T01:50:15.862257",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1359,7 +1355,7 @@
     ]
   },
   "2458": {
-    "fetched_at": "2026-12-02T03:47:13.382476",
+    "fetched_at": "2026-12-03T01:50:18.958436",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1369,7 +1365,7 @@
     ]
   },
   "2388": {
-    "fetched_at": "2026-12-02T03:47:12.997091",
+    "fetched_at": "2026-12-03T01:50:17.999376",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1379,7 +1375,7 @@
     ]
   },
   "2352": {
-    "fetched_at": "2026-12-02T03:47:12.079959",
+    "fetched_at": "2026-12-03T01:50:17.015249",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1390,7 +1386,7 @@
     ]
   },
   "2363": {
-    "fetched_at": "2026-12-02T03:47:12.341711",
+    "fetched_at": "2026-12-03T01:50:17.342011",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1400,7 +1396,7 @@
     ]
   },
   "3041": {
-    "fetched_at": "2026-12-02T03:47:13.917123",
+    "fetched_at": "2026-12-03T01:50:20.502044",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1410,7 +1406,7 @@
     ]
   },
   "2436": {
-    "fetched_at": "2026-12-02T03:47:13.191890",
+    "fetched_at": "2026-12-03T01:50:18.621844",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1420,7 +1416,7 @@
     ]
   },
   "3014": {
-    "fetched_at": "2026-12-02T03:47:13.694007",
+    "fetched_at": "2026-12-03T01:50:19.763586",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1430,7 +1426,7 @@
     ]
   },
   "2401": {
-    "fetched_at": "2026-12-02T03:47:12.821506",
+    "fetched_at": "2026-12-03T01:50:18.352484",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1440,7 +1436,7 @@
     ]
   },
   "3035": {
-    "fetched_at": "2026-12-02T03:47:14.110627",
+    "fetched_at": "2026-12-03T01:50:20.185241",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1452,7 +1448,7 @@
     ]
   },
   "3073O": {
-    "fetched_at": "2026-12-02T03:47:14.334986",
+    "fetched_at": "2026-12-03T01:50:21.255003",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1462,7 +1458,7 @@
     ]
   },
   "3094": {
-    "fetched_at": "2026-12-02T03:47:14.503264",
+    "fetched_at": "2026-12-03T01:50:20.858295",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1472,7 +1468,7 @@
     ]
   },
   "3006": {
-    "fetched_at": "2026-12-02T03:47:13.575005",
+    "fetched_at": "2026-12-03T01:50:19.422444",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1483,7 +1479,7 @@
     ]
   },
   "3150": {
-    "fetched_at": "2026-12-02T03:47:15.100143",
+    "fetched_at": "2026-12-03T01:50:21.929917",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1493,7 +1489,7 @@
     ]
   },
   "3122O": {
-    "fetched_at": "2026-12-02T03:47:14.707299",
+    "fetched_at": "2026-12-03T01:50:21.609314",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1503,7 +1499,7 @@
     ]
   },
   "3141O": {
-    "fetched_at": "2026-12-02T03:47:14.883816",
+    "fetched_at": "2026-12-03T01:50:22.258885",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1513,7 +1509,7 @@
     ]
   },
   "2316": {
-    "fetched_at": "2026-12-02T03:47:15.821977",
+    "fetched_at": "2026-12-03T01:50:23.624937",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1525,7 +1521,7 @@
     ]
   },
   "1815O": {
-    "fetched_at": "2026-12-02T03:47:15.580141",
+    "fetched_at": "2026-12-03T01:50:23.957796",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1535,7 +1531,7 @@
     ]
   },
   "2355": {
-    "fetched_at": "2026-12-02T03:47:15.934998",
+    "fetched_at": "2026-12-03T01:50:22.948278",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1545,7 +1541,7 @@
     ]
   },
   "3169O": {
-    "fetched_at": "2026-12-02T03:47:15.332796",
+    "fetched_at": "2026-12-03T01:50:22.609370",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1557,7 +1553,7 @@
     ]
   },
   "2367": {
-    "fetched_at": "2026-12-02T03:47:16.052044",
+    "fetched_at": "2026-12-03T01:50:23.287508",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1567,7 +1563,7 @@
     ]
   },
   "2402": {
-    "fetched_at": "2026-12-02T03:47:16.374417",
+    "fetched_at": "2026-12-03T01:50:24.623501",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1587,7 +1583,7 @@
     ]
   },
   "6121O": {
-    "fetched_at": "2026-12-02T03:47:16.601463",
+    "fetched_at": "2026-12-03T01:50:25.027821",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1597,7 +1593,7 @@
     ]
   },
   "3211O": {
-    "fetched_at": "2026-12-02T03:47:16.780160",
+    "fetched_at": "2026-12-03T01:50:25.468542",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1607,7 +1603,7 @@
     ]
   },
   "2368": {
-    "fetched_at": "2026-12-02T03:47:16.197399",
+    "fetched_at": "2026-12-03T01:50:24.254363",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1619,7 +1615,7 @@
     ]
   },
   "1503": {
-    "fetched_at": "2026-12-02T03:47:17.366679",
+    "fetched_at": "2026-12-03T01:50:26.022351",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1639,7 +1635,7 @@
     ]
   },
   "1504": {
-    "fetched_at": "2026-12-02T03:47:17.007836",
+    "fetched_at": "2026-12-03T01:50:25.708520",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1651,7 +1647,7 @@
     ]
   },
   "8086O": {
-    "fetched_at": "2026-12-02T03:47:17.559410",
+    "fetched_at": "2026-12-03T01:50:26.664258",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1661,7 +1657,7 @@
     ]
   },
   "5309O": {
-    "fetched_at": "2026-12-02T03:47:17.181651",
+    "fetched_at": "2026-12-03T01:50:26.332653",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1671,7 +1667,7 @@
     ]
   },
   "2340": {
-    "fetched_at": "2026-12-02T03:47:17.949149",
+    "fetched_at": "2026-12-03T01:50:27.609368",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1681,7 +1677,7 @@
     ]
   },
   "2338": {
-    "fetched_at": "2026-12-02T03:47:18.324918",
+    "fetched_at": "2026-12-03T01:50:27.946339",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1691,7 +1687,7 @@
     ]
   },
   "3016": {
-    "fetched_at": "2026-12-02T03:47:18.143488",
+    "fetched_at": "2026-12-03T01:50:27.052407",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1701,7 +1697,7 @@
     ]
   },
   "3374O": {
-    "fetched_at": "2026-12-02T03:47:17.768660",
+    "fetched_at": "2026-12-03T01:50:27.282685",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1712,7 +1708,7 @@
     ]
   },
   "3376": {
-    "fetched_at": "2026-12-02T03:47:18.625624",
+    "fetched_at": "2026-12-03T01:50:28.286660",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1722,7 +1718,7 @@
     ]
   },
   "3042": {
-    "fetched_at": "2026-12-02T03:47:19.350888",
+    "fetched_at": "2026-12-03T01:50:29.627910",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1733,7 +1729,7 @@
     ]
   },
   "3548O": {
-    "fetched_at": "2026-12-02T03:47:18.446343",
+    "fetched_at": "2026-12-03T01:50:28.609448",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1743,7 +1739,7 @@
     ]
   },
   "3019": {
-    "fetched_at": "2026-12-02T03:47:19.155587",
+    "fetched_at": "2026-12-03T01:50:28.931664",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1765,7 +1761,7 @@
     ]
   },
   "6230": {
-    "fetched_at": "2026-12-02T03:47:18.849115",
+    "fetched_at": "2026-12-03T01:50:29.201552",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1776,7 +1772,7 @@
     ]
   },
   "2349": {
-    "fetched_at": "2026-12-02T03:47:19.845741",
+    "fetched_at": "2026-12-03T01:50:29.956811",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1798,7 +1794,7 @@
     ]
   },
   "8069O": {
-    "fetched_at": "2026-12-02T03:47:19.609379",
+    "fetched_at": "2026-12-03T01:50:30.245368",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1810,7 +1806,7 @@
     ]
   },
   "4906": {
-    "fetched_at": "2026-12-02T03:47:20.398357",
+    "fetched_at": "2026-12-03T01:50:31.248431",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1822,7 +1818,7 @@
     ]
   },
   "3189": {
-    "fetched_at": "2026-12-02T03:47:19.961183",
+    "fetched_at": "2026-12-03T01:50:30.504202",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1834,19 +1830,19 @@
     ]
   },
   "2332": {
-    "fetched_at": "2026-12-02T03:47:20.162000",
+    "fetched_at": "2026-12-03T01:50:30.864911",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
-    "headline_count": 5,
+    "headline_count": 6,
     "sample_headlines": [
+      "Nuclias Unity Simplifies Network Operations with AI-Powered Intelligence, MSP Mode and Usage-Based Licensing",
       "D-Link Expands DAP-E3620 Series BE3600 Wi-Fi 7 Enterprise Access Point",
-      "Nuclias Unity Powers Scalable, Unified Cloud Control for Enterprise Networks",
-      "D-Link Makes Wi-Fi 7 Practical for Modern Homes and Flexible Broadband Access"
+      "Nuclias Unity Powers Scalable, Unified Cloud Control for Enterprise Networks"
     ]
   },
   "3533": {
-    "fetched_at": "2026-12-02T03:47:20.995937",
+    "fetched_at": "2026-12-03T01:50:32.572036",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1856,7 +1852,7 @@
     ]
   },
   "4904": {
-    "fetched_at": "2026-12-02T03:47:20.774155",
+    "fetched_at": "2026-12-03T01:50:32.306209",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1868,7 +1864,7 @@
     ]
   },
   "3605": {
-    "fetched_at": "2026-12-02T03:47:20.575373",
+    "fetched_at": "2026-12-03T01:50:32.071560",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1878,7 +1874,7 @@
     ]
   },
   "3026": {
-    "fetched_at": "2026-12-02T03:47:21.185193",
+    "fetched_at": "2026-12-03T01:50:32.890043",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1888,7 +1884,7 @@
     ]
   },
   "6173O": {
-    "fetched_at": "2026-12-02T03:47:21.357366",
+    "fetched_at": "2026-12-03T01:50:33.435202",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],
@@ -1898,7 +1894,7 @@
     ]
   },
   "6116": {
-    "fetched_at": "2026-12-02T03:47:21.537653",
+    "fetched_at": "2026-12-03T01:50:33.861686",
     "sentiment_score": 0,
     "signal": "neutral",
     "keywords": [],

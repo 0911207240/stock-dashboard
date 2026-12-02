@@ -488,5 +488,19 @@
    "y10_chg20": 15,
    "credit_chg20": 0.17
   }
+ },
+ {
+  "level": "normal",
+  "reasons": [],
+  "date": "2026-12-03",
+  "n_push": 0,
+  "regime": "盤整",
+  "macro": {
+   "y_short": 4.22,
+   "y10": 5.07,
+   "curve": 0.86,
+   "y10_chg20": 12,
+   "credit_chg20": -0.06
+  }
  }
 ]
