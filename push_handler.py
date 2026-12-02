@@ -143,18 +143,27 @@ def _run_weekly_push() -> str:
         pass
 
     corr_warning = ""
+    holdings = {}
     try:
-        from portfolio_manager import load_holdings
+        from portfolio_manager import load as load_holdings
         holdings      = load_holdings()
         holding_names = [v["name"] for v in holdings.values()]
         alerts        = calc_holding_correlation(all_data, holding_names)
         corr_warning  = build_correlation_warning(alerts)
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"  [週報] 相關性檢查失敗：{e}")
+
+    stress = ""
+    try:
+        from data_fetcher import fetch, fetch_taiex
+        from portfolio import build_stress_test
+        stress = build_stress_test(holdings, {t: fetch(t, "6mo") for t in holdings}, fetch_taiex("6mo"))
+    except Exception as e:
+        print(f"  [週報] 壓力測試失敗：{e}")
 
     msg = build_weekly_message(weekly, date_str,
                                sector_report=sector_report,
-                               corr_warning=corr_warning)
+                               corr_warning=corr_warning + ("\n\n" + stress if stress else ""))
     _save_report("weekly", msg)
     return f"週報已存入 push_reports.json，共 {len(weekly)} 檔"
 

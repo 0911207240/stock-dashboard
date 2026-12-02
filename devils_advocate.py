@@ -21,6 +21,7 @@ OBJECTIONS = {
     "bad_hist":  "個股歷史勝率低於40%",
     "bear_mkt":  "大盤處於空頭",
     "gap_up":    "昨日開高幅度過大（缺口≥4%），隔日回補機率高",
+    "w_down":    "週線空頭（週收盤 < 10週線 < 20週線），日線反彈逆大趨勢",
     # 基本面（框架 06：估值過高、會計紅旗、增長放緩、負債、現金轉換差）
     "f_rich":    "估值偏高（本益比>50 或 EV/EBITDA>30）",
     "f_cash":    "獲利沒轉成現金（營運現金流／淨利 < 0.8）",
@@ -32,6 +33,11 @@ OBJECTIONS = {
     # 輿情（ptt_sentiment，由 scanner 加入）
     "s_hot":     "PTT 股版狂熱且非反串，短線過熱",
 }
+
+
+def _weekly_close(df: pd.DataFrame) -> pd.Series:
+    """日K 轉週收盤（週五為一週）。本週未收完時最後一根是本週至今。"""
+    return df["Close"].astype(float).resample("W-FRI").last().dropna()
 
 
 def challenge(c: dict, df: pd.DataFrame, regime: dict = None) -> list[str]:
@@ -51,6 +57,14 @@ def challenge(c: dict, df: pd.DataFrame, regime: dict = None) -> list[str]:
             prev_c = float(close.iloc[-2])
             if prev_c > 0 and (float(df["Open"].iloc[-1]) / prev_c - 1) * 100 >= 4:
                 out.append("gap_up")
+    except Exception:
+        pass
+    try:   # 分開 try：索引不是日期時只略過週線這條
+        wk = _weekly_close(df)
+        if len(wk) >= 20:
+            ma10, ma20 = wk.iloc[-10:].mean(), wk.iloc[-20:].mean()
+            if wk.iloc[-1] < ma10 < ma20:
+                out.append("w_down")
     except Exception:
         pass
 
@@ -133,7 +147,24 @@ def kill_conditions(c: dict, df: pd.DataFrame) -> list[str]:
             out.append(f"收盤跌破昨日低點 {float(df['Low'].astype(float).iloc[-1]):.2f}")
     except Exception:
         pass
+    try:
+        wk = _weekly_close(df)
+        if len(wk) >= 10:
+            out.append(f"週收盤跌破 10 週線 {float(wk.iloc[-10:].mean()):.2f}")
+    except Exception:
+        pass
     vr = c.get("vol_ratio")
     if vr and vr >= 1.5:
         out.append("隔日量比掉到 1 以下（追價買盤消失）")
     return out
+
+
+if __name__ == "__main__":
+    # 自我檢查：連續下跌 30 週的假資料要出現 w_down 與週線失效條件
+    idx = pd.bdate_range("2026-01-05", periods=150)
+    px = pd.Series(range(300, 150, -1), index=idx, dtype=float)
+    d = pd.DataFrame({"Close": px, "High": px + 1, "Low": px - 1, "Open": px})
+    assert "w_down" in challenge({}, d), challenge({}, d)
+    assert any("10 週線" in k for k in kill_conditions({}, d))
+    assert "w_down" not in challenge({}, d.iloc[::-1].set_axis(idx))  # 上漲時不該出現
+    print("devils_advocate 自我檢查 OK")

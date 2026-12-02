@@ -269,3 +269,41 @@ def build_correlation_alert(all_data: dict, threshold: float = 0.85) -> str | No
     if not alerts:
         return None
     return "🔗 【持股相關性警報】以下配對高度相關，建議檢視是否分散不足\n" + "\n".join(alerts)
+
+
+def build_stress_test(holdings: dict, price_data: dict, market_df, drop: float = -20.0) -> str:
+    """壓力測試：大盤跌 drop% 時，用各持股近 60 日 β 估算損失（不含現金，只算持股）。
+    holdings：portfolio_manager.load() 的 {ticker: {name, shares}}；price_data：{ticker: 日K}。
+    shortcut: β 是線性歷史估計，崩盤時相關性會上升、實際跌幅通常更深；之後若要更準可改用 2020/3、2022 實際回檔重播。"""
+    from analyzer import calc_beta_rs
+    rows = []
+    for ticker, h in holdings.items():
+        df = price_data.get(ticker)
+        if df is None or df.empty or not h.get("shares"):
+            continue
+        value = float(df["Close"].iloc[-1]) * h["shares"]
+        beta = calc_beta_rs(df, market_df)["beta"]
+        loss = max(-value, value * beta * drop / 100)   # 最多賠光市值
+        rows.append((h.get("name", ticker), value, beta, loss))
+    total = sum(r[1] for r in rows)
+    if total <= 0:
+        return ""
+    loss = sum(r[3] for r in rows)
+    lines = [f"🧯 【壓力測試】假設大盤 {drop:.0f}%（依近 60 日 β 推估）",
+             f"  持股市值 ${total:,.0f} → 估計損失 ${abs(loss):,.0f}（{loss / total * 100:.1f}%）",
+             "  損失最大："]
+    for name, value, beta, l in sorted(rows, key=lambda r: r[3])[:3]:
+        lines.append(f"  • {name} β{beta:.2f}｜約 ${abs(l):,.0f}（佔總損失 {l / loss * 100:.0f}%）" if loss else f"  • {name}")
+    lines.append("  ⚠️ β 為歷史估計，急跌時個股常同步下跌，實際可能更深")
+    return "\n".join(lines)
+
+
+if __name__ == "__main__":
+    # 自我檢查：β=2 的持股在大盤 -20% 時應估損約 40%
+    import pandas as pd
+    m = pd.Series([100 * (1.01 if i % 2 else 0.99) ** i for i in range(80)], dtype=float)
+    s = 50 * (1 + 2 * m.pct_change().fillna(0)).cumprod()
+    out = build_stress_test({"X": {"name": "測試", "shares": 1000}}, {"X": pd.DataFrame({"Close": s})},
+                            pd.DataFrame({"Close": m}))
+    assert "(-40.0%)" in out.replace("（", "(").replace("）", ")"), out
+    print("portfolio 壓力測試自我檢查 OK")
