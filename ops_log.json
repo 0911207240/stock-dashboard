@@ -592,5 +592,16 @@
       "早安日報：今日尚未執行（GitHub 排程可能延遲）"
     ],
     "action": "已自動補跑台股每日掃描一次"
+  },
+  {
+    "date": "2026-12-03",
+    "summary": {
+      "daily_scan.yml": "成功",
+      "us_scan.yml": "成功",
+      "morning_briefing.yml": "成功",
+      "coverage": "192/192"
+    },
+    "issues": [],
+    "action": null
   }
 ]
