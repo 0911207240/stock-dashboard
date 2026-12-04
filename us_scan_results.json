@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "timestamp": "2026-12-04 05:04",
+  "timestamp": "2026-12-04 18:43",
   "signals": [
     {
       "name": "Palantir",
@@ -8,7 +8,7 @@
       "score": -2,
       "price": 181.77,
       "change_pct": -1.13,
-      "vol_ratio": 0.64,
+      "vol_ratio": 0.73,
       "week52_pct": 73.2,
       "valuation": {
         "trailing_pe": 118.58451,
