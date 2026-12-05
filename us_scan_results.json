@@ -1,32 +1,133 @@
 {
-  "date": "2026-12-04",
-  "timestamp": "2026-12-04 18:43",
+  "date": "2026-12-05",
+  "timestamp": "2026-12-05 10:58",
   "signals": [
     {
-      "name": "Palantir",
-      "ticker": "PLTR",
+      "name": "美光",
+      "ticker": "MU",
       "score": -2,
-      "price": 181.77,
-      "change_pct": -1.13,
-      "vol_ratio": 0.73,
-      "week52_pct": 73.2,
+      "price": 727.08,
+      "change_pct": -4.47,
+      "vol_ratio": 0.99,
+      "week52_pct": 54.0,
       "valuation": {
-        "trailing_pe": 118.58451,
-        "forward_pe": 66.16763,
-        "ev_to_ebitda": 117.878,
-        "peg": 1.2601,
-        "fcf_yield": 0.0065,
-        "cash_conversion": 1.12,
-        "revenue_growth": 0.959,
-        "target_upside": 0.3179,
-        "recommendation": 1.76471
+        "trailing_pe": 9.289116,
+        "forward_pe": 3.3847048,
+        "ev_to_ebitda": 6.826,
+        "peg": 0.16,
+        "fcf_yield": 0.0372,
+        "cash_conversion": 1.06,
+        "revenue_growth": 3.793,
+        "target_upside": 1.1768,
+        "recommendation": 1.36735
+      },
+      "bear": [],
+      "signals": [
+        "KD 死亡交叉 (K=78.9)",
+        "威廉%R 超買回落 (-21.1)"
+      ]
+    },
+    {
+      "name": "KLA",
+      "ticker": "KLAC",
+      "score": -2,
+      "price": 145.65,
+      "change_pct": -5.6,
+      "vol_ratio": 1.15,
+      "week52_pct": 23.5,
+      "valuation": {
+        "trailing_pe": 36.58396,
+        "forward_pe": 20.590242,
+        "ev_to_ebitda": 29.096,
+        "peg": 1.1433,
+        "fcf_yield": 0.0148,
+        "cash_conversion": 0.86,
+        "revenue_growth": 0.289,
+        "target_upside": 0.4808,
+        "recommendation": 1.75862
+      },
+      "bear": [],
+      "signals": [
+        "KD 死亡交叉 (K=67.4)",
+        "威廉%R 超買回落 (-32.6)"
+      ]
+    },
+    {
+      "name": "英特爾",
+      "ticker": "INTC",
+      "score": -2,
+      "price": 58.51,
+      "change_pct": -7.22,
+      "vol_ratio": 1.03,
+      "week52_pct": 26.5,
+      "valuation": {
+        "forward_pe": 33.10425,
+        "ev_to_ebitda": 17.111,
+        "fcf_yield": 0.0026,
+        "revenue_growth": 0.209,
+        "target_upside": 0.5069,
+        "recommendation": 2.5102
       },
       "bear": [
-        "f_rich"
+        "f_loss"
       ],
       "signals": [
-        "KD 死亡交叉 (K=92.7)",
-        "布林通道上軌回落"
+        "KD 死亡交叉 (K=63.3)",
+        "威廉%R 超買回落 (-36.7)"
+      ]
+    },
+    {
+      "name": "亞馬遜",
+      "ticker": "AMZN",
+      "score": -2,
+      "price": 254.52,
+      "change_pct": -1.65,
+      "vol_ratio": 0.81,
+      "week52_pct": 65.4,
+      "valuation": {
+        "trailing_pe": 20.916733,
+        "forward_pe": 23.680954,
+        "ev_to_ebitda": 16.266,
+        "peg": 1.1455,
+        "fcf_yield": -0.0124,
+        "cash_conversion": 1.25,
+        "revenue_growth": 0.121,
+        "target_upside": 0.2613,
+        "recommendation": 1.32258
+      },
+      "bear": [
+        "f_fcf"
+      ],
+      "signals": [
+        "MACD 死亡交叉",
+        "KD 死亡交叉 (K=59.8)"
+      ]
+    },
+    {
+      "name": "戴爾",
+      "ticker": "DELL",
+      "score": -2,
+      "price": 355.17,
+      "change_pct": -5.59,
+      "vol_ratio": 0.81,
+      "week52_pct": 51.2,
+      "valuation": {
+        "trailing_pe": 12.975109,
+        "forward_pe": 9.504064,
+        "ev_to_ebitda": 10.203,
+        "peg": 0.2803,
+        "fcf_yield": -0.0022,
+        "cash_conversion": 1.0,
+        "revenue_growth": 1.034,
+        "target_upside": 0.5041,
+        "recommendation": 1.82759
+      },
+      "bear": [
+        "f_fcf"
+      ],
+      "signals": [
+        "KD 死亡交叉 (K=73.6)",
+        "威廉%R 超買回落 (-26.4)"
       ]
     }
   ]
