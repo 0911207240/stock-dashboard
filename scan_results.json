@@ -1,181 +1,63 @@
 {
-  "date": "2026-12-08",
-  "timestamp": "2026-12-08 16:02",
+  "date": "2026-12-09",
+  "timestamp": "2026-12-09 15:07",
   "regime": {
-    "state": "盤整",
-    "emoji": "🟡",
-    "macro_desc": "10年債 5.00%（20日 +14bp）｜長短利差 +0.77｜信用面穩定"
+    "state": "空頭",
+    "emoji": "🔴",
+    "macro_desc": "10年債 5.00%（20日 +14bp）｜長短利差 +0.76｜信用面穩定"
   },
   "buy_signals": [
     {
-      "name": "微軟",
-      "ticker": "MSFT",
-      "score": 3,
-      "price": 458.57000732421875,
-      "change_pct": 1.9,
-      "vol_ratio": 0.86,
-      "is_holding": false,
-      "signals": [
-        "RSI 從超賣區回升 (32.4)",
-        "KD 黃金交叉 (K=22.3)",
-        "布林通道下軌反彈"
-      ]
-    },
-    {
-      "name": "國泰金",
-      "ticker": "2882.TW",
+      "name": "合庫金",
+      "ticker": "5880.TW",
       "score": 2,
-      "price": 95.30000305175781,
-      "change_pct": 1.49,
-      "vol_ratio": 0.31,
+      "price": 26.049999237060547,
+      "change_pct": 0.19,
+      "vol_ratio": 1.37,
       "is_holding": false,
       "signals": [
-        "KD 黃金交叉 (K=20.0)",
-        "威廉%R 超賣反彈 (-79.5)"
+        "KD 黃金交叉 (K=39.4)",
+        "威廉%R 超賣反彈 (-71.7)"
       ]
     },
     {
-      "name": "華南金",
-      "ticker": "2880.TW",
+      "name": "振發",
+      "ticker": "5426.TWO",
       "score": 1,
-      "price": 42.20000076293945,
-      "change_pct": 3.56,
-      "vol_ratio": 0.85,
+      "price": 22.25,
+      "change_pct": 3.25,
+      "vol_ratio": 1.32,
       "is_holding": true,
       "signals": [
-        "威廉%R 超賣反彈 (-75.2)"
-      ]
-    },
-    {
-      "name": "信大水泥",
-      "ticker": "1109.TW",
-      "score": 2,
-      "price": 11.949999809265137,
-      "change_pct": 1.27,
-      "vol_ratio": 1.33,
-      "is_holding": false,
-      "signals": [
-        "KD 黃金交叉 (K=35.3)",
-        "威廉%R 超賣反彈 (-70.0)"
-      ]
-    },
-    {
-      "name": "元大台灣高息低波",
-      "ticker": "00713.TW",
-      "score": 2,
-      "price": 59.400001525878906,
-      "change_pct": 0.85,
-      "vol_ratio": 1.13,
-      "is_holding": false,
-      "signals": [
-        "MACD 黃金交叉",
-        "KD 黃金交叉 (K=42.2)"
-      ]
-    },
-    {
-      "name": "技嘉",
-      "ticker": "2376.TW",
-      "score": 2,
-      "price": 248.0,
-      "change_pct": 3.33,
-      "vol_ratio": 0.7,
-      "is_holding": false,
-      "signals": [
-        "KD 黃金交叉 (K=28.6)",
-        "威廉%R 超賣反彈 (-71.4)"
-      ]
-    },
-    {
-      "name": "仁寶",
-      "ticker": "2324.TW",
-      "score": 2,
-      "price": 25.549999237060547,
-      "change_pct": 3.65,
-      "vol_ratio": 0.58,
-      "is_holding": false,
-      "signals": [
-        "KD 黃金交叉 (K=37.3)",
-        "威廉%R 超賣反彈 (-68.8)"
-      ]
-    },
-    {
-      "name": "開發金",
-      "ticker": "2883.TW",
-      "score": 2,
-      "price": 29.25,
-      "change_pct": 0.69,
-      "vol_ratio": 0.67,
-      "is_holding": false,
-      "signals": [
-        "KD 黃金交叉 (K=25.5)",
-        "威廉%R 超賣反彈 (-79.5)"
-      ]
-    },
-    {
-      "name": "IC_3073",
-      "ticker": "3073.TWO",
-      "score": 2,
-      "price": 14.100000381469727,
-      "change_pct": 3.68,
-      "vol_ratio": 0.39,
-      "is_holding": false,
-      "signals": [
-        "KD 黃金交叉 (K=7.8)",
-        "布林通道下軌反彈"
-      ]
-    },
-    {
-      "name": "IC_3141",
-      "ticker": "3141.TWO",
-      "score": 2,
-      "price": 61.0,
-      "change_pct": 5.17,
-      "vol_ratio": 1.01,
-      "is_holding": false,
-      "signals": [
-        "KD 黃金交叉 (K=47.5)",
-        "威廉%R 超賣反彈 (-69.4)"
-      ]
-    },
-    {
-      "name": "銘異",
-      "ticker": "2429.TW",
-      "score": 2,
-      "price": 24.149999618530273,
-      "change_pct": 2.77,
-      "vol_ratio": 0.98,
-      "is_holding": false,
-      "signals": [
-        "KD 黃金交叉 (K=30.6)",
-        "威廉%R 超賣反彈 (-77.1)"
-      ]
-    },
-    {
-      "name": "元太",
-      "ticker": "8069.TWO",
-      "score": 2,
-      "price": 127.0,
-      "change_pct": 6.72,
-      "vol_ratio": 0.65,
-      "is_holding": false,
-      "signals": [
-        "MACD 黃金交叉",
-        "威廉%R 超賣反彈 (-56.2)"
+        "KD 黃金交叉 (K=34.1)"
       ]
     }
   ],
   "sell_signals": [
     {
-      "name": "合勤控",
-      "ticker": "3704.TW",
+      "name": "華通",
+      "ticker": "2313.TW",
       "score": -2,
-      "price": 40.5,
-      "change_pct": 0.25,
-      "vol_ratio": 1.41,
+      "price": 214.5,
+      "change_pct": -4.24,
+      "vol_ratio": 0.3,
       "is_holding": false,
       "signals": [
-        "KD 死亡交叉 (K=84.8)",
-        "布林通道上軌回落"
+        "KD 死亡交叉 (K=57.0)",
+        "威廉%R 超買回落 (-25.7)"
+      ]
+    },
+    {
+      "name": "振樺電",
+      "ticker": "8114.TW",
+      "score": -2,
+      "price": 154.0,
+      "change_pct": -2.84,
+      "vol_ratio": 1.03,
+      "is_holding": false,
+      "signals": [
+        "KD 死亡交叉 (K=63.9)",
+        "威廉%R 超買回落 (-22.0)"
       ]
     }
   ],
@@ -188,46 +70,32 @@
     "market": "悲觀",
     "watch": [
       {
-        "name": "台積電",
+        "name": "欣興",
         "kind": "悲觀",
-        "mentions": 66,
-        "inst_net": 3287,
-        "note": "美國設1.4奈米廠引發掏空疑慮，偏空但有人護航"
+        "mentions": 76,
+        "inst_net": 2689,
+        "note": "連兩天跌停，多喊崩、信心差"
       },
       {
-        "name": "智邦",
+        "name": "技嘉",
         "kind": "悲觀",
-        "mentions": 59,
-        "inst_net": 234,
-        "note": "營收創高仍崩，套牢者改歌自嘲，偏悲觀"
+        "mentions": 58,
+        "inst_net": 105,
+        "note": "月減加怕被美方調查，酸需求暢旺"
+      },
+      {
+        "name": "緯創",
+        "kind": "悲觀",
+        "mentions": 52,
+        "inst_net": 62,
+        "note": "營收強但股價弱，多說沒用、等解套"
       },
       {
         "name": "奇鋐",
         "kind": "悲觀",
         "mentions": 49,
-        "inst_net": 202,
-        "note": "爭論散熱會否砍單，多數認為通殺沒救"
-      },
-      {
-        "name": "技嘉",
-        "kind": "悲觀",
-        "mentions": 52,
-        "inst_net": 138,
-        "note": "涉疑轉賣中國加營收月減，多喊崩、怕被查"
-      },
-      {
-        "name": "創意",
-        "kind": "悲觀",
-        "mentions": 33,
-        "inst_net": 16,
-        "note": "營收大增但多說已反映、沒用"
-      },
-      {
-        "name": "旺宏",
-        "kind": "悲觀",
-        "mentions": 70,
-        "inst_net": 9,
-        "note": "營收月減，大量酸旺綠、說好的300，明顯看空"
+        "inst_net": 24,
+        "note": "業績好仍跌停，有人說信心全無"
       }
     ]
   }

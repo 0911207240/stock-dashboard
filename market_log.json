@@ -1779,5 +1779,20 @@
     ],
     "portfolio_value": 1039068.0,
     "portfolio_pnl": 82728.0
+  },
+  {
+    "date": "2026-12-09",
+    "taiex_close": 38633.29,
+    "taiex_chg_pct": -0.88,
+    "regime": "空頭",
+    "regime_emoji": "🔴",
+    "min_score": 90,
+    "top_sectors": [
+      "網通設備",
+      "資訊服務/雲端",
+      "航運"
+    ],
+    "portfolio_value": 1027402.0,
+    "portfolio_pnl": 71062.0
   }
 ]

@@ -544,5 +544,21 @@
    "y10_chg20": 14,
    "credit_chg20": -0.42
   }
+ },
+ {
+  "level": "caution",
+  "reasons": [
+   "大盤空頭"
+  ],
+  "date": "2026-12-09",
+  "n_push": 0,
+  "regime": "空頭",
+  "macro": {
+   "y_short": 4.25,
+   "y10": 5.0,
+   "curve": 0.76,
+   "y10_chg20": 14,
+   "credit_chg20": -0.67
+  }
  }
 ]
