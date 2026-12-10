@@ -647,5 +647,19 @@
     },
     "issues": [],
     "action": null
+  },
+  {
+    "date": "2026-12-11",
+    "summary": {
+      "daily_scan.yml": "未執行",
+      "us_scan.yml": "未執行",
+      "morning_briefing.yml": "未執行"
+    },
+    "issues": [
+      "台股每日掃描：今日尚未執行（GitHub 排程可能延遲）",
+      "美股掃描：今日尚未執行（GitHub 排程可能延遲）",
+      "早安日報：今日尚未執行（GitHub 排程可能延遲）"
+    ],
+    "action": "已自動補跑台股每日掃描一次"
   }
 ]
