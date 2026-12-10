@@ -1809,5 +1809,20 @@
     ],
     "portfolio_value": 1046210.0,
     "portfolio_pnl": 89870.0
+  },
+  {
+    "date": "2026-12-11",
+    "taiex_close": 38880.12,
+    "taiex_chg_pct": 0.64,
+    "regime": "盤整",
+    "regime_emoji": "🟡",
+    "min_score": 85,
+    "top_sectors": [
+      "網通設備",
+      "水泥",
+      "資訊服務/雲端"
+    ],
+    "portfolio_value": 1046210.0,
+    "portfolio_pnl": 89870.0
   }
 ]

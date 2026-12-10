@@ -1,24 +1,12 @@
 {
-  "date": "2026-12-10",
-  "timestamp": "2026-12-10 18:46",
+  "date": "2026-12-11",
+  "timestamp": "2026-12-11 01:11",
   "regime": {
     "state": "盤整",
     "emoji": "🟡",
-    "macro_desc": "10年債 4.94%（20日 -5bp）｜長短利差 +0.69｜信用利差擴大⚠️"
+    "macro_desc": "10年債 4.91%（20日 -9bp）｜長短利差 +0.67｜信用利差擴大⚠️"
   },
   "buy_signals": [
-    {
-      "name": "元大高股息",
-      "ticker": "0056.TW",
-      "score": 1,
-      "price": 46.84000015258789,
-      "change_pct": 1.28,
-      "vol_ratio": 0.58,
-      "is_holding": true,
-      "signals": [
-        "KD 黃金交叉 (K=27.7)"
-      ]
-    },
     {
       "name": "台灣50",
       "ticker": "0050.TW",
@@ -29,6 +17,18 @@
       "is_holding": true,
       "signals": [
         "KD 黃金交叉 (K=11.2)"
+      ]
+    },
+    {
+      "name": "元大高股息",
+      "ticker": "0056.TW",
+      "score": 1,
+      "price": 46.84000015258789,
+      "change_pct": 1.28,
+      "vol_ratio": 0.58,
+      "is_holding": true,
+      "signals": [
+        "KD 黃金交叉 (K=27.7)"
       ]
     },
     {
@@ -178,49 +178,42 @@
   },
   "daytrade": [],
   "ptt": {
-    "market": "悲觀",
+    "market": "無共識",
     "watch": [
       {
-        "name": "台達電",
+        "name": "陽明",
         "kind": "悲觀",
-        "mentions": 120,
-        "inst_net": 1274,
-        "note": "營收月減，大量喊丸子、看500-800"
-      },
-      {
-        "name": "金像電",
-        "kind": "悲觀",
-        "mentions": 45,
-        "inst_net": 1234,
-        "note": "營收月減，酸偽成長循環股"
+        "mentions": 25,
+        "inst_net": 1534,
+        "note": "月增仍喊下去，股價沒反應"
       },
       {
         "name": "永豐金",
         "kind": "悲觀",
-        "mentions": 145,
+        "mentions": 115,
         "inst_net": 977,
-        "note": "11月自結僅0.02，喊丸、金融股最爛"
+        "note": "11月僅賺0.02，一片喊爛喊跌停"
       },
       {
-        "name": "欣興",
+        "name": "中信金",
         "kind": "悲觀",
-        "mentions": 89,
-        "inst_net": 630,
-        "note": "多酸ABF擴產遇景氣反轉，少數喊衝"
+        "mentions": 72,
+        "inst_net": 387,
+        "note": "自結弱、股利恐衰退，擔心破60"
       },
       {
         "name": "微星",
         "kind": "悲觀",
-        "mentions": 52,
+        "mentions": 56,
         "inst_net": 64,
-        "note": "月減年減，多數喊爛、下去"
+        "note": "營收月減，御三家最爛別碰"
       },
       {
-        "name": "南亞",
+        "name": "技嘉",
         "kind": "悲觀",
-        "mentions": 119,
-        "inst_net": 5,
-        "note": "營收後喊下去、空單，樣本多談晶片管制"
+        "mentions": 114,
+        "inst_net": 52,
+        "note": "出口管制疑雲，酸澄清是急了"
       }
     ]
   }
