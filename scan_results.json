@@ -1,63 +1,174 @@
 {
-  "date": "2026-12-09",
-  "timestamp": "2026-12-09 15:07",
+  "date": "2026-12-10",
+  "timestamp": "2026-12-10 18:46",
   "regime": {
-    "state": "空頭",
-    "emoji": "🔴",
-    "macro_desc": "10年債 5.00%（20日 +14bp）｜長短利差 +0.76｜信用面穩定"
+    "state": "盤整",
+    "emoji": "🟡",
+    "macro_desc": "10年債 4.94%（20日 -5bp）｜長短利差 +0.69｜信用利差擴大⚠️"
   },
   "buy_signals": [
     {
-      "name": "合庫金",
-      "ticker": "5880.TW",
-      "score": 2,
-      "price": 26.049999237060547,
-      "change_pct": 0.19,
-      "vol_ratio": 1.37,
-      "is_holding": false,
+      "name": "元大高股息",
+      "ticker": "0056.TW",
+      "score": 1,
+      "price": 46.84000015258789,
+      "change_pct": 1.28,
+      "vol_ratio": 0.58,
+      "is_holding": true,
       "signals": [
-        "KD 黃金交叉 (K=39.4)",
-        "威廉%R 超賣反彈 (-71.7)"
+        "KD 黃金交叉 (K=27.7)"
       ]
     },
     {
-      "name": "振發",
-      "ticker": "5426.TWO",
+      "name": "台灣50",
+      "ticker": "0050.TW",
       "score": 1,
-      "price": 22.25,
-      "change_pct": 3.25,
-      "vol_ratio": 1.32,
+      "price": 91.0999984741211,
+      "change_pct": 0.72,
+      "vol_ratio": 0.74,
       "is_holding": true,
       "signals": [
-        "KD 黃金交叉 (K=34.1)"
+        "KD 黃金交叉 (K=11.2)"
+      ]
+    },
+    {
+      "name": "國泰金",
+      "ticker": "2882.TW",
+      "score": 2,
+      "price": 95.5999984741211,
+      "change_pct": 2.14,
+      "vol_ratio": 0.72,
+      "is_holding": false,
+      "signals": [
+        "KD 黃金交叉 (K=25.9)",
+        "威廉%R 超賣反彈 (-72.7)"
+      ]
+    },
+    {
+      "name": "第一金",
+      "ticker": "2892.TW",
+      "score": 1,
+      "price": 36.25,
+      "change_pct": 3.42,
+      "vol_ratio": 0.57,
+      "is_holding": true,
+      "signals": [
+        "KD 黃金交叉 (K=27.2)"
+      ]
+    },
+    {
+      "name": "台泥",
+      "ticker": "1101.TW",
+      "score": 1,
+      "price": 24.399999618530273,
+      "change_pct": 0.83,
+      "vol_ratio": 0.65,
+      "is_holding": true,
+      "signals": [
+        "KD 黃金交叉 (K=15.2)"
+      ]
+    },
+    {
+      "name": "國泰永續高股息",
+      "ticker": "00878.TW",
+      "score": 1,
+      "price": 28.450000762939453,
+      "change_pct": 0.89,
+      "vol_ratio": 0.66,
+      "is_holding": true,
+      "signals": [
+        "KD 黃金交叉 (K=15.1)"
+      ]
+    },
+    {
+      "name": "美律",
+      "ticker": "2439.TW",
+      "score": 2,
+      "price": 56.70000076293945,
+      "change_pct": 1.43,
+      "vol_ratio": 1.42,
+      "is_holding": false,
+      "signals": [
+        "RSI 從超賣區回升 (30.9)",
+        "KD 黃金交叉 (K=10.2)"
+      ]
+    },
+    {
+      "name": "南茂",
+      "ticker": "8150.TW",
+      "score": 1,
+      "price": 70.0999984741211,
+      "change_pct": 3.09,
+      "vol_ratio": 0.79,
+      "is_holding": true,
+      "signals": [
+        "KD 黃金交叉 (K=22.9)"
+      ]
+    },
+    {
+      "name": "銘異",
+      "ticker": "2429.TW",
+      "score": 2,
+      "price": 24.950000762939453,
+      "change_pct": 6.62,
+      "vol_ratio": 0.96,
+      "is_holding": false,
+      "signals": [
+        "KD 黃金交叉 (K=45.4)",
+        "威廉%R 超賣反彈 (-54.6)"
+      ]
+    },
+    {
+      "name": "嘉澤",
+      "ticker": "3533.TW",
+      "score": 2,
+      "price": 1555.0,
+      "change_pct": 2.64,
+      "vol_ratio": 0.77,
+      "is_holding": false,
+      "signals": [
+        "MACD 黃金交叉",
+        "KD 黃金交叉 (K=22.2)"
       ]
     }
   ],
   "sell_signals": [
     {
-      "name": "華通",
-      "ticker": "2313.TW",
-      "score": -2,
-      "price": 214.5,
-      "change_pct": -4.24,
-      "vol_ratio": 0.3,
-      "is_holding": false,
+      "name": "台積電",
+      "ticker": "2330.TW",
+      "score": -1,
+      "price": 2110.0,
+      "change_pct": -0.14,
+      "vol_ratio": 0.87,
+      "is_holding": true,
       "signals": [
-        "KD 死亡交叉 (K=57.0)",
-        "威廉%R 超買回落 (-25.7)"
+        "MACD 死亡交叉"
       ]
     },
     {
-      "name": "振樺電",
-      "ticker": "8114.TW",
+      "name": "陽明",
+      "ticker": "2609.TW",
       "score": -2,
-      "price": 154.0,
-      "change_pct": -2.84,
-      "vol_ratio": 1.03,
+      "price": 57.29999923706055,
+      "change_pct": -1.21,
+      "vol_ratio": 1.21,
       "is_holding": false,
       "signals": [
-        "KD 死亡交叉 (K=63.9)",
-        "威廉%R 超買回落 (-22.0)"
+        "KD 死亡交叉 (K=55.6)",
+        "威廉%R 超買回落 (-23.5)"
+      ]
+    },
+    {
+      "name": "中石化",
+      "ticker": "1314.TW",
+      "score": -2,
+      "price": 7.119999885559082,
+      "change_pct": -1.93,
+      "vol_ratio": 0.88,
+      "is_holding": false,
+      "signals": [
+        "KD 死亡交叉 (K=68.7)",
+        "威廉%R 超買回落 (-23.9)"
       ]
     }
   ],
@@ -70,32 +181,46 @@
     "market": "悲觀",
     "watch": [
       {
+        "name": "台達電",
+        "kind": "悲觀",
+        "mentions": 120,
+        "inst_net": 1274,
+        "note": "營收月減，大量喊丸子、看500-800"
+      },
+      {
+        "name": "金像電",
+        "kind": "悲觀",
+        "mentions": 45,
+        "inst_net": 1234,
+        "note": "營收月減，酸偽成長循環股"
+      },
+      {
+        "name": "永豐金",
+        "kind": "悲觀",
+        "mentions": 145,
+        "inst_net": 977,
+        "note": "11月自結僅0.02，喊丸、金融股最爛"
+      },
+      {
         "name": "欣興",
         "kind": "悲觀",
-        "mentions": 76,
-        "inst_net": 2689,
-        "note": "連兩天跌停，多喊崩、信心差"
+        "mentions": 89,
+        "inst_net": 630,
+        "note": "多酸ABF擴產遇景氣反轉，少數喊衝"
       },
       {
-        "name": "技嘉",
-        "kind": "悲觀",
-        "mentions": 58,
-        "inst_net": 105,
-        "note": "月減加怕被美方調查，酸需求暢旺"
-      },
-      {
-        "name": "緯創",
+        "name": "微星",
         "kind": "悲觀",
         "mentions": 52,
-        "inst_net": 62,
-        "note": "營收強但股價弱，多說沒用、等解套"
+        "inst_net": 64,
+        "note": "月減年減，多數喊爛、下去"
       },
       {
-        "name": "奇鋐",
+        "name": "南亞",
         "kind": "悲觀",
-        "mentions": 49,
-        "inst_net": 24,
-        "note": "業績好仍跌停，有人說信心全無"
+        "mentions": 119,
+        "inst_net": 5,
+        "note": "營收後喊下去、空單，樣本多談晶片管制"
       }
     ]
   }
