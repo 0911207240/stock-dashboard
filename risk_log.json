@@ -576,17 +576,19 @@
   }
  },
  {
-  "level": "normal",
-  "reasons": [],
+  "level": "caution",
+  "reasons": [
+   "大盤空頭"
+  ],
   "date": "2026-12-11",
   "n_push": 0,
-  "regime": "盤整",
+  "regime": "空頭",
   "macro": {
    "y_short": 4.24,
-   "y10": 4.91,
-   "curve": 0.67,
-   "y10_chg20": -9,
-   "credit_chg20": -1.98
+   "y10": 4.93,
+   "curve": 0.69,
+   "y10_chg20": -7,
+   "credit_chg20": -2.25
   }
  }
 ]
