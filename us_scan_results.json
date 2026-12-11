@@ -1,31 +1,32 @@
 {
-  "date": "2026-12-08",
-  "timestamp": "2026-12-08 15:11",
+  "date": "2026-12-11",
+  "timestamp": "2026-12-11 18:59",
   "signals": [
     {
-      "name": "微軟",
-      "ticker": "MSFT",
-      "score": 3,
-      "price": 458.57,
-      "change_pct": 1.9,
-      "vol_ratio": 0.86,
-      "week52_pct": 52.3,
+      "name": "Palantir",
+      "ticker": "PLTR",
+      "score": -2,
+      "price": 180.87,
+      "change_pct": -4.0,
+      "vol_ratio": 1.1,
+      "week52_pct": 72.3,
       "valuation": {
-        "trailing_pe": 23.933716,
-        "forward_pe": 18.927423,
-        "ev_to_ebitda": 16.894,
-        "peg": 1.48,
-        "fcf_yield": 0.0009,
-        "cash_conversion": 1.37,
-        "revenue_growth": 0.188,
-        "target_upside": 0.3873,
-        "recommendation": 1.34483
+        "trailing_pe": 116.81579,
+        "forward_pe": 69.19315,
+        "ev_to_ebitda": 124.464,
+        "peg": 1.23,
+        "fcf_yield": 0.0062,
+        "cash_conversion": 1.12,
+        "revenue_growth": 0.959,
+        "target_upside": 0.2563,
+        "recommendation": 1.72222
       },
-      "bear": [],
+      "bear": [
+        "f_rich"
+      ],
       "signals": [
-        "RSI 從超賣區回升 (32.4)",
-        "KD 黃金交叉 (K=22.3)",
-        "布林通道下軌反彈"
+        "KD 死亡交叉 (K=52.6)",
+        "威廉%R 超買回落 (-22.7)"
       ]
     }
   ]
